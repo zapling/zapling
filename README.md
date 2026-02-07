@@ -10,7 +10,6 @@ $ echo "Hello World" | asciify
 $ cat /etc/profile
 
 NAME=Andreas Palm
-EMAIL=me[a]andreaspalm.se
 WORKPLACE=Fabled AB
 PROFESSION=System Developer
 PROFESSION_DESC=Fullstack development consultant
