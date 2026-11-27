@@ -11,6 +11,5 @@ $ cat /etc/profile
 
 NAME=Andreas Palm
 WORKPLACE=Fabled AB
-PROFESSION=System Developer
-PROFESSION_DESC=Fullstack development consultant
+PROFESSION=Platfrom Engineer | System Developer
 ```
